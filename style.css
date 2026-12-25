@@ -1,0 +1,192 @@
+body{
+    text-align: center;
+    font-family:var(--font-main);
+    margin: 0;
+}
+
+a{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+p{
+    color: black;
+}
+
+.snowman{
+    font-size: 80px;
+    animation: float 4s linear infinite;
+}
+
+/* @keyframes float{
+    0% 100% {transform: translaytey{0};}
+    50% {transform: translaytey{-14px};}
+} */
+.fower{
+    background-color: rgb(0,0,255);
+    color: black;
+    font-size: 24px;
+}
+
+.hr{
+    width: 140px;
+
+}
+.card:hover{
+    background-color: rgb(137,239,117);
+    transform: scale(1.1);
+}
+.btn{
+    border-radius: 25px;
+    background-color: brown;
+    padding: 12px,24px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.btn:hover{
+    background: rgb(136,252,3);
+    transform:scale(1.1);
+}
+.index{
+    background-color: aliceblue;
+}
+.noweber{
+    background-color: blue;
+}
+.snowman2{
+    color:black;
+}
+.html{
+    color:black;
+}
+.happi{
+    color:black;
+}
+.name{
+    color:black;
+}
+.lowe{
+    color:black;
+}
+.happi4{
+    color:black
+}
+.facts{
+     display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 30px 30px;
+
+}
+.box{
+    background-color: white;
+
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0auto;
+}
+.card{
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 30px 22px;
+}
+.box.card{
+    background-color: aliceblue;
+    border: 1px solid#bcdcff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgb(1,8,83);
+}
+div{
+    display: block;
+    unicode-bidi: isolate;
+
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.happi7{
+    background-color: #15202c;
+}
+.hr{
+    color: skyblue;
+}
+
+.dark{
+    background-color: rgb(36, 36, 107);
+    margin: 0;
+    padding: 90px 30px;
+}
+
+header{
+    background-color: rgb(36, 36, 107);
+}
+.hr2{
+    margin: 0;
+}
+
+nav{
+    padding: 20px;
+}
+
+.sub{
+    color: lightblue;
+}
+
+.sub3{
+    color: white;
+    padding: 20px;
+}
+
+.box, .card {
+    background: white;
+    border: 1px solid #bcdcff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(25, 55, 109, 0.12);
+    transition: transform 0.3s;
+}
+
+.box {
+    padding: 24px 16px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.box, .card {
+    background: white;
+    border: 1px solid #bcdcff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(25, 55, 109, 0.12);
+    transition: transform 0.3s;
+}
+
+.card {
+    padding: 30px 22px;
+}
+
+.section-ice{
+    background-color: rgb(176, 176, 252);
+    padding: 40px;
+}
+
+.section-dark{
+        background-color: rgb(36, 36, 107);
+        padding: 30px;
+}
+
+
+    
